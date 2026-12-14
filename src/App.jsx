@@ -1,11 +1,22 @@
+import { Routes, Route } from 'react-router-dom'
 import './App.css'
+import Navbar from './components/Navbar'
+import Accueil from './pages/Accueil'
+import NotFound from './pages/NotFound'
+import Personnages from './universes/rickandmorty/pages/Personnages'
 
 function App() {
   return (
-    <main className="contenu">
-      <h1>FanBase</h1>
-      <p>Rick and Morty, Disney et Studio Ghibli.</p>
-    </main>
+    <>
+      <Navbar />
+      <main className="contenu">
+        <Routes>
+          <Route path="/" element={<Accueil />} />
+          <Route path="/rick-and-morty/personnages" element={<Personnages />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+    </>
   )
 }
 
