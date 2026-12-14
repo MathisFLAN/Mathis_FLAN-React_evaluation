@@ -1,0 +1,7 @@
+/* CSS généré à l'aide de l'IA */
+
+.carte { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+.carte img { width: 100%; display: block; }
+.carte-corps { padding: 12px; }
+.carte-corps h2 { font-size: 1.1rem; margin: 0 0 6px; }
+.carte-corps p { margin: 0; color: #555; }
