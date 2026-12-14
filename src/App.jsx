@@ -2,7 +2,7 @@ import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import Navbar from './components/Navbar'
 import Accueil from './pages/Accueil'
-import NotFound from './pages/notFound'
+import NotFound from './pages/NotFound'
 import Personnages from './universes/rickandmorty/pages/Personnages'
 import PersonnageDetail from './universes/rickandmorty/pages/PersonnageDetail'
 
