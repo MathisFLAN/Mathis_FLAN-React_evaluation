@@ -4,6 +4,7 @@ import Loader from '../../../components/Loader'
 import ErrorMessage from '../../../components/ErrorMessage'
 import Pagination from '../../../components/Pagination'
 import PersonnageCard from '../components/PersonnageCard'
+import FiltresPersonnages from '../components/FiltresPersonnages'
 
 function Personnages() {
   const [personnages, setPersonnages] = useState([])
@@ -11,6 +12,11 @@ function Personnages() {
   const [page, setPage] = useState(1)
   const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState(null)
+  const [nom, setNom] = useState('')
+  const [statut, setStatut] = useState('')
+
+function handleNomChange(valeur) { setNom(valeur); setPage(1) }
+function handleStatutChange(valeur) { setStatut(valeur); setPage(1) }
 
   useEffect(() => {
     let ignore = false
@@ -19,7 +25,7 @@ function Personnages() {
       setIsLoading(true)
       setError(null)
       try {
-        const data = await getPersonnages(page)
+        const data = await getPersonnages(page, { name: nom.trim(), status: statut })
         if (!ignore) {
           setPersonnages(data.results)
           setTotalPages(data.info.pages)
@@ -33,7 +39,7 @@ function Personnages() {
 
     loadPersonnages()
     return () => { ignore = true }
-  }, [page])
+  }, [page, nom, statut])
 
   let contenu
   if (isLoading) {
@@ -53,6 +59,12 @@ function Personnages() {
   return (
     <section>
       <h1>Rick and Morty · Personnages</h1>
+      <FiltresPersonnages
+        nom={nom}
+        statut={statut}
+        onNomChange={handleNomChange}
+        onStatutChange={handleStatutChange}
+      />
       {contenu}
       <Pagination page={page} totalPages={totalPages} onPageChange={setPage} />
     </section>

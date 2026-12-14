@@ -6,3 +6,5 @@
 
 .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
 .pagination { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 24px 0; }
+
+.filtres { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 20px; }
