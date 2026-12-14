@@ -10,3 +10,10 @@ export async function getPersonnages(page = 1, filtres = {}) {
   if (!response.ok) throw new Error(`Le serveur a répondu ${response.status}`)
   return response.json()
 }
+
+export async function getPersonnage(id) {
+  const response = await fetch(`${API_URL}/character/${id}`)
+  if (response.status === 404) throw new Error(`Aucun personnage avec l'identifiant ${id}`)
+  if (!response.ok) throw new Error(`Le serveur a répondu ${response.status}`)
+  return response.json()
+}

@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Accueil from './pages/Accueil'
 import NotFound from './pages/NotFound'
 import Personnages from './universes/rickandmorty/pages/Personnages'
+import PersonnageDetail from './universes/rickandmorty/pages/PersonnageDetail'
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Accueil />} />
           <Route path="/rick-and-morty/personnages" element={<Personnages />} />
+          <Route path="/rick-and-morty/personnages/:id" element={<PersonnageDetail />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
