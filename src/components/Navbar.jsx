@@ -8,6 +8,8 @@ function Navbar() {
       <ul className="navbar-liens">
         <li><NavLink to="/" end>Accueil</NavLink></li>
         <li><NavLink to="/rick-and-morty/personnages">Rick and Morty</NavLink></li>
+        <li><NavLink to="/disney/personnages">Disney</NavLink></li>
+        <li><NavLink to="/ghibli/films">Studio Ghibli</NavLink></li>
       </ul>
     </nav>
   )

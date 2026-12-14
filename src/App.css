@@ -8,3 +8,9 @@
 .pagination { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 24px 0; }
 
 .filtres { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 20px; }
+
+.sous-nav { display: flex; gap: 16px; margin-bottom: 20px; }
+.sous-nav a { text-decoration: none; }
+.sous-nav a.active { font-weight: bold; text-decoration: underline; }
+.liste-simple { list-style: none; padding: 0; }
+.liste-simple li { background: white; padding: 10px 14px; margin-bottom: 8px; border-radius: 8px; }
