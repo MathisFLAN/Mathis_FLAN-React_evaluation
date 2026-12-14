@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: '/MathisFlan_ProjetFinal/',
+  base: '/Mathis_FLAN-React_evaluation/',
   plugins: [react()],
 })
